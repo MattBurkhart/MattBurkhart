@@ -4,7 +4,7 @@ At Apple I taught software to groups from under five people to more than thirty,
 
 ## Work
 
-- **[State Captive Index](https://captiveindex.realtech.one/)**: a public index of US states' captive insurance law. Every claim carries its source and a grade; the sources are re-checked weekly.
+- **[State Captive Index](https://captiveindex.realtech.one/)**: a public index of US states' captive insurance law. Claims cite official sources and carry a grade; open questions are marked open. Sources are re-checked weekly.
 - **[ask-the-index](https://github.com/MattBurkhart/ask-the-index)**: a RAG tool that shows only the sentences code has checked. Every data update is re-tested on a frozen test set before it goes live. [Try it](https://ask.captiveindex.realtech.one/).
 - **[index-retrieval-baseline](https://github.com/MattBurkhart/index-retrieval-baseline)**: does a RAG tool need vector search? Measured on a frozen test set: at 686 claims, the simpler design held. Then built on Databricks.
 - **[captive-index-mcp](https://github.com/MattBurkhart/captive-index-mcp)**: an MCP server in TypeScript, and a Claude skill whose script holds each sentence of an answer to the claims it cites.
