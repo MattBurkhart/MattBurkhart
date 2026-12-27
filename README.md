@@ -8,9 +8,9 @@ At Apple I taught software to groups from under five people to more than thirty,
 - **[ask-the-index](https://github.com/MattBurkhart/ask-the-index)**: a RAG tool that shows only the sentences code has checked. Every data update is re-tested on a frozen test set before it goes live. [Try it](https://ask.captiveindex.realtech.one/).
 - **[index-retrieval-baseline](https://github.com/MattBurkhart/index-retrieval-baseline)**: does a RAG tool need vector search? Measured on a frozen test set: at 686 claims, the simpler design held. Then built on Databricks.
 - **[captive-index-mcp](https://github.com/MattBurkhart/captive-index-mcp)**: an MCP server in TypeScript, and a Claude skill whose script holds each sentence of an answer to the claims it cites.
-- **[loss-run-extraction](https://github.com/MattBurkhart/loss-run-extraction)**: Claude reads insurance loss runs from PDF, code checks the reading, and a person confirms the rest. On invented documents, one person: about a tenth of the time of keying by hand; 1 field wrong in 1,949 across three loss runs. Also built on Microsoft 365 and Azure.
+- **[loss-run-extraction](https://github.com/MattBurkhart/loss-run-extraction)**: Claude reads insurance loss runs from PDF, code checks the reading, and a person confirms the rest. On invented documents, one person: about a tenth of the time of keying by hand; 1 field wrong in 1,949 across three loss runs. Also on Microsoft 365 and Azure.
 
-Each repository has a video.
+Each repository has a video. Dashboards: [Tableau](https://public.tableau.com/app/profile/matt.burkhart).
 
 ## How I work
 
