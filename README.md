@@ -10,8 +10,9 @@ At Apple I taught software to groups from under five people to more than thirty,
 - **[captive-index-mcp](https://github.com/MattBurkhart/captive-index-mcp)**: an MCP server in TypeScript, and a Claude skill whose script holds each sentence of an answer to the claims it cites.
 - **[loss-run-extraction](https://github.com/MattBurkhart/loss-run-extraction)**: Claude reads insurance loss runs from PDF, code checks the reading, and a person confirms the rest. On invented documents, one person: about a tenth of the time of keying by hand; 1 field wrong in 1,949 across three loss runs. Also on Microsoft 365 and Azure.
 - **[captive-fit](https://github.com/MattBurkhart/captive-fit)**: a readiness check for a business weighing a captive insurance company, live in production. A few figures go in; an answer, the reasons for it and a two-page PDF report come out. [Try it](https://captivefit.realtech.one/).
+- **[cstore-osha-enforcement](https://github.com/MattBurkhart/cstore-osha-enforcement)**: OSHA inspections at convenience stores since FY2004, modeled in SQL (DuckDB) and Python. The two agree on 11 published tables, cell by cell, and federal counts are within 1% of OSHA's published totals.
 
-Each repository has a video. Dashboards: [Tableau](https://public.tableau.com/app/profile/matt.burkhart).
+Each repository but the last has a video. Dashboards: [Tableau](https://public.tableau.com/app/profile/matt.burkhart).
 
 ## How I work
 
